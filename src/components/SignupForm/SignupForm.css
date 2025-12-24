@@ -1,0 +1,108 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #ffffff;
+}
+
+.signup-container {
+  width: 600px;
+  color: #000000;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  width: 140px;
+  font-weight: 600;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 65%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+  height: 50px;
+}
+
+.agree {
+  justify-content: flex-start;
+}
+
+.agree label {
+  margin-left: 8px;
+}
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background-color: #179c88;
+}
+
+/* ===== Table Styling ===== */
+.table-section {
+  margin-top: 30px;
+}
+
+.table-section h3 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #555; /* gray background */
+  color: rgb(255, 254, 254); /* white text */
+}
+
+
+th,
+td {
+  border: 1px solid #777;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #333;
+  color: rgb(255, 255, 255);
+}
+
+tr:nth-child(even) {
+  background-color: #666;
+}
+table:hover {
+  background-color: hwb(141 10% 45% / 0.62);
+}
